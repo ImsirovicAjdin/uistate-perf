@@ -1,0 +1,45 @@
+{
+  "name": "@uistate/perf",
+  "version": "1.0.0",
+  "description": "Non-invasive performance monitoring for @uistate/core stores: method wrapping, path heatmaps, timeline recording, browser overlay, downloadable JSON reports",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "postinstall": "node self-test.js",
+    "self-test": "node self-test.js"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./perfMonitor": "./perfMonitor.js",
+    "./overlay": "./overlay.js"
+  },
+  "files": [
+    "index.js",
+    "perfMonitor.js",
+    "overlay.js",
+    "self-test.js",
+    "LICENSE"
+  ],
+  "keywords": [
+    "uistate",
+    "performance",
+    "profiler",
+    "event-state",
+    "reactive",
+    "devtools",
+    "path-heatmap",
+    "timeline"
+  ],
+  "peerDependencies": {
+    "@uistate/core": ">=5.0.0"
+  },
+  "author": {
+    "name": "Ajdin Imsirovic",
+    "url": "https://www.linkedin.com/in/ajdin-imsirovic"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ImsirovicAjdin/uistate-perf"
+  }
+}
